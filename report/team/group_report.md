@@ -2,8 +2,12 @@
 
 - **Mã nhóm:** Nhom044, lớp K5-L2. Seed QC là `Nhom044`. Task CVAT gốc 93–98, task đã sửa 99–102.
 - **Phân công:** xem [TEAM.md](../../TEAM.md). P1 phụ trách script, P2 hướng dẫn và kế hoạch, P3 nhật ký và báo cáo lỗi model, P4 QC và quyết định, P5 phần cuối (slide, báo cáo, nộp bài).
+- **Chia lô ở T4 (bảng 4 người trong `TEAM.md`):**
+  - Vòng 1 đọc báo cáo script: P1 lo1, lo2; P2 lo3, lo4; P3 lo5; P4 lo6.
+  - Vòng 2 mở box và sửa: P1 lo6 (sửa dz); P2 lo1, lo2 (sửa lo1); P3 lo3, lo4 (sửa cả hai); P4 lo5.
+  - Vòng 3 xác minh sau sửa: P1 lo5; P2 lo6; P3 lo1, lo2; P4 lo3, lo4.
 - **Mốc:** `audit_plan.md` push lúc 12:02. Bài khóa với tag `lock-d25` lúc 16:49.
-- **Công cụ AI:** Claude Code trên máy chung hỗ trợ viết script và soạn tài liệu, chỉ dùng số liệu nhãn và văn bản, không đưa ảnh hay dữ liệu VF. Mọi kết luận khi mở box và QC đều do thành viên xem trực tiếp trên CVAT (cột `reviewer`).
+- **Công cụ AI:** Claude Code trên máy chung hỗ trợ viết script và soạn tài liệu, chỉ dùng số liệu nhãn và văn bản, không đưa ảnh hay dữ liệu VF. Mọi kết luận khi mở box và QC đều do thành viên xem trực tiếp trên CVAT. Box mở ở T4 do người phụ trách lô theo bảng xoay vòng trong `TEAM.md` xem; `audit_log.csv` ghi reviewer P3 cho mọi dòng, và cột `rechecked` của `fix_log.csv` ghi "vòng 3 (P3, …)", vì P3 giữ nhật ký. QC ghi đúng người chấm ở cột `reviewer` của `qc.csv`.
 
 ## Bảng 6 lô
 
