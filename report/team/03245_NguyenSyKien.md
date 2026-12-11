@@ -8,6 +8,28 @@ Nhóm Nhom044 · Day 25 · vai trò trong [TEAM.md](../../TEAM.md)
 - Quyết định 6 lô trong `decision.md`.
 - <bổ sung phần việc khác>
 
+## Box tôi chấm trong QC (`qc.csv`, reviewer P4)
+
+Tổng 15 box (lo5 4, lo6 11): E6 9, OK 4, E8 1, E3 1.
+
+| Số | Lô | Frame | Box | Class | Mã | Mức | Ghi chú |
+|---|---|---|---|---|---|---|---|
+| 46 | lo5 | s02f33 | p26 | Car | OK |  |  |
+| 47 | lo5 | s04f58 | p14 | Car | E6 | chinh | box trùng xe bên cạnh, lệch ~1.5 m sang dải phân cách |
+| 48 | lo5 | s05f19 | p18 | Car | E8 | nhe | xe bị bụi cây che trong camera mà cờ che khuất = không |
+| 49 | lo5 | s05f19 | p34 | Car | E6 | chinh | chỉ có điểm mặt đường, không có vật |
+| 50 | lo6 | s01f43 | p15 | Cyclist | E6 | chinh | là tán cây, lơ lửng ~0.9 m |
+| 51 | lo6 | s01f43 | p17 | Car | OK |  |  |
+| 52 | lo6 | s01f43 | p29 | Car | E6 | chinh | là bụi cây dải phân cách |
+| 53 | lo6 | s01f43 | p34 | Car | E3 | chinh | box ngắn 3.4 m so với xe sedan ~4.5 m |
+| 54 | lo6 | s01f56 | p4 | Cyclist | E6 | chinh | là hàng rào cây |
+| 55 | lo6 | s01f56 | p6 | Cyclist | E6 | chinh | là cây nhỏ trên dải phân cách |
+| 56 | lo6 | s03f57 | p15 | Car | E6 | chinh | box không có điểm nào |
+| 57 | lo6 | s03f57 | p17 | Cyclist | E6 | chinh | là cây trong bãi cỏ sau rào |
+| 58 | lo6 | s04f47 | p9 | Car | OK |  |  |
+| 59 | lo6 | s04f47 | p15 | Car | E6 | chinh | box nằm trên chính xe mình (0.9 m) |
+| 60 | lo6 | s05f41 | p1 | Car | OK |  |  |
+
 ## Phiếu cá nhân
 
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |

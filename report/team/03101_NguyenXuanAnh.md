@@ -10,6 +10,28 @@ Nhóm Nhom044 · Day 25 · vai trò trong [TEAM.md](../../TEAM.md)
 - QC: box số 16–30 trong `qc.csv` (reviewer P2).
 - <bổ sung phần việc khác>
 
+## Box tôi chấm trong QC (`qc.csv`, reviewer P2)
+
+Tổng 15 box (lo2 4, lo3 10, lo4 1): OK 7, E6 4, E3 1, E7 1, E1 1, E4 1.
+
+| Số | Lô | Frame | Box | Class | Mã | Mức | Ghi chú |
+|---|---|---|---|---|---|---|---|
+| 16 | lo2 | s03f33 | p11 | Cyclist | E6 | chinh | là bụi cây, không có người đạp xe |
+| 17 | lo2 | s03f33 | p12 | Cyclist | E3 | chinh | box dài 2.4 m so với xe máy ~1.7 m, thừa phía sau |
+| 18 | lo2 | s05f28 | p16 | Car | OK |  |  |
+| 19 | lo2 | s05f28 | p19 | Cyclist | E6 | chinh | là tủ điện sau bụi cây |
+| 20 | lo3 | s01f33 | p2 | Cyclist | E6 | chinh | là cột barie cổng |
+| 21 | lo3 | s01f33 | p22 | Car | OK |  |  |
+| 22 | lo3 | s03f14 | p8 | Cyclist | OK |  |  |
+| 23 | lo3 | s03f14 | p15 | Car | E6 | chinh | là hàng cây bụi ven đường |
+| 24 | lo3 | s03f45 | p26 | Car | OK |  |  |
+| 25 | lo3 | s03f45 | p33 | Car | E7 | chinh | đầu xe nhô ra khỏi box ~0.6 m |
+| 26 | lo3 | s05f12 | p8 | Car | OK |  |  |
+| 27 | lo3 | s05f24 | p19 | Car | OK |  |  |
+| 28 | lo3 | s05f24 | p29 | Cyclist | E1 | nang | ngược hướng, xe máy chạy sang trái mà box quay sang phải |
+| 29 | lo3 | s05f24 | p31 | Car | E4 | chinh | là người đi xe máy điện, không phải Car |
+| 30 | lo4 | s02f06 | p6 | Car | OK |  |  |
+
 ## Phiếu cá nhân
 
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |

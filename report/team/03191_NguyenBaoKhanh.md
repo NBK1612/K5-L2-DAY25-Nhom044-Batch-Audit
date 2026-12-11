@@ -10,6 +10,28 @@ Nhóm Nhom044 · Day 25 · vai trò trong [TEAM.md](../../TEAM.md)
 - QC: box số 1–15 trong `qc.csv` (reviewer P1).
 - <bổ sung phần việc khác>
 
+## Box tôi chấm trong QC (`qc.csv`, reviewer P1)
+
+Tổng 15 box (lo1 9, lo2 6): E6 7, OK 6, E2 1, E4 1.
+
+| Số | Lô | Frame | Box | Class | Mã | Mức | Ghi chú |
+|---|---|---|---|---|---|---|---|
+| 1 | lo1 | s01f29 | p16 | Cyclist | E6 | chinh | box ma ở hàng cây bụi, không có người đạp xe |
+| 2 | lo1 | s01f59 | p38 | Car | E2 | chinh | lơ lửng ~1.1 m, xe bị xe phía trước che chỉ thấy nóc |
+| 3 | lo1 | s03f21 | p9 | Car | E6 | chinh | là biển báo trên cột, không phải xe |
+| 4 | lo1 | s03f21 | p11 | Car | OK |  | đáy hở ~0.3 m sát ngưỡng |
+| 5 | lo1 | s03f21 | p16 | Car | E6 | chinh | là hàng rào trắng |
+| 6 | lo1 | s03f49 | p15 | Car | E4 | chinh | là người đi xe máy (Cyclist), không phải Car |
+| 7 | lo1 | s03f49 | p19 | Car | E6 | chinh | box nằm trên chính xe mình (1 m) |
+| 8 | lo1 | s04f15 | p19 | Car | E6 | chinh | chỉ là bãi cỏ sau rào, đáy chìm ~0.8 m |
+| 9 | lo1 | s05f39 | p29 | Car | OK |  |  |
+| 10 | lo2 | s01f05 | p17 | Pedestrian | OK |  | camera bị xe sát bên che nên chỉ xét được bằng LiDAR |
+| 11 | lo2 | s01f05 | p24 | Car | OK |  |  |
+| 12 | lo2 | s01f44 | p24 | Car | E6 | chinh | trùng với xe phía trước, lùi ~2 m |
+| 13 | lo2 | s02f22 | p6 | Pedestrian | OK |  |  |
+| 14 | lo2 | s03f33 | p3 | Truck | E6 | chinh | là bụi cây trong dải cỏ, không có Truck |
+| 15 | lo2 | s03f33 | p10 | Pedestrian | OK |  |  |
+
 ## Phiếu cá nhân
 
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
