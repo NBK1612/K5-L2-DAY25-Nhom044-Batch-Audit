@@ -32,3 +32,5 @@ lo4,s04f27,p10,Car,3,P3,Y,OK,,lô,Y,"pp_id 626, 12,2 m (vòng 3 trên lo4_fixed,
 lo4,s04f27,p13,Car,3,P3,Y,OK,,lô,Y,"pp_id 447, 20,7 m (vòng 3 trên lo4_fixed): box ôm vừa xe"
 lo6,s01f43,p17,Car,3,P3,Y,OK,,lô,Y,"pp_id 405, 17,0 m (vòng 3 trên lo6_fixed, task 102): sau hạ 0,48 m đáy box chạm mặt đường"
 lo6,s01f43,p4,Cyclist,3,P3,Y,E4,chinh,box,Y,"pp_id 62, 34,5 m (vòng 3 trên lo6_fixed): không phải Cyclist; không xét được độ cao"
+lo1,s01f59,p26,Car,3,P3,Y,OK,,lô,Y,"pp_id 632, 9,2 m, 1267 điểm (vòng 3 bổ sung trên lo1_fixed): đám điểm nằm gọn trong box; điểm lọt box gốc 0,70 -> sau dịch 1,00"
+lo1,s01f59,p21,Car,3,P3,Y,E1,nang,box,N,"pp_id 447, 3,0 m, 3007 điểm (vòng 3 bổ sung): box sai hướng, ôm thiếu xe; lỗi lẻ của box sát xe thu dữ liệu, không do phép dịch (điểm lọt box 0,84 -> 0,98 sau dịch)"
