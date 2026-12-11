@@ -2,7 +2,7 @@
 
 - Mã nhóm: Nhom044 (task CVAT `D25-NHOM044-lo1` … `lo6`, seed QC `--group Nhom044`)
 - Lớp: K5-L2
-- Máy chung: máy của P1 (giữ đủ 6 lô trong `data/` và 6 task CVAT 87–92)
+- Máy chung: máy của P1 (giữ đủ 6 lô trong `data/` và 6 task CVAT 93–98)
 
 Mỗi người có một mã vai `P1` … `P5`; dùng đúng mã này trong mọi nhật ký. T4 có 3 vòng, sau mỗi vòng lô chuyển sang người kế tiếp, nên mỗi lô qua 3 người. `lo1` … `lo6` trong bảng là 6 lô; số lô trong ô là lô bạn phụ trách ở vòng đó.
 
@@ -52,6 +52,6 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | P4 · Nguyễn Sỹ Kiên |
 | Thành viên thứ 5: bước cuối T7–T8, slide, báo cáo nhóm, `submit-d25` | P5 · Lê Ngọc Dũng |
 
-**Nhóm dùng bảng 4 người ở trên cho P1–P4 ở T4.** P5 không giữ lô ở T4, chỉ làm bước cuối sau `lock-d25`. Cả 6 task CVAT (87–92) nằm trên máy P1, nên ai làm lô nào thì mở task đó trên máy P1 (ngồi cùng máy, hoặc đăng nhập CVAT của máy P1 qua mạng LAN nếu được).
+**Nhóm dùng bảng 4 người ở trên cho P1–P4 ở T4.** P5 không giữ lô ở T4, chỉ làm bước cuối sau `lock-d25`. Cả 6 task CVAT (93–98) nằm trên máy P1, nên ai làm lô nào thì mở task đó trên máy P1 (ngồi cùng máy, hoặc đăng nhập CVAT của máy P1 qua mạng LAN nếu được).
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
