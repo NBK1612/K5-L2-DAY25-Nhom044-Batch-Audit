@@ -1,1 +1,7 @@
 lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo4,s05f09,p1,Car,2,P3,Y,E3,chinh,lô,N,"pp_id 949, 26 m: box 2,43 x 1,46 x 1,25 m; xe thật to hơn box cả dài, rộng, cao (A); khớp cờ L-SIZE"
+lo4,s04f07,p22,Car,2,P3,Y,E3,chinh,lô,N,"pp_id 823, 14 m: box 2,85 x 1,42 x 1,32 m sai kích thước; kèm sai hướng (E1, lỗi lẻ)"
+lo4,s03f52,p32,Cyclist,2,P3,Y,E6,chinh,box,N,"pp_id 863, 17 m (box ngẫu nhiên): box ma, là cây, không có người"
+lo3,s01f33,p23,Cyclist,2,P3,Y,E4,chinh,box,N,"pp_id 802, 19 m: xe đạp không có người bị gán Cyclist; không xác định được L-YAW (lệch 154° so với Car pp_id 4)"
+lo3,s03f14,p25,Cyclist,2,P3,Y,E1,nang,box,N,"pp_id 787, 27 m: camera cho thấy box quay ngược so với người đạp xe (A); 1/2 Cyclist xác nhận L-YAW, chưa đủ 2/3"
+lo3,s04f59,p3,Car,2,P3,Y,E6,chinh,box,N,"pp_id 552, 11 m (box ngẫu nhiên): box không có vật (box ma); đỉnh đám điểm -0,76 m thấp hơn đỉnh box -0,09 m"
