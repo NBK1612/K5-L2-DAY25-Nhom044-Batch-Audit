@@ -1,1 +1,2 @@
 lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo3,class,Cyclist,dyaw,3.1416,"L-YAW: 2/2 Cyclist thật mở trên camera quay ngược (s03f14 pp_id 787, s03f45 pp_id 277); 3 box mở khác không phải Cyclist nên không xét được hướng",38,"Cyclist ngược Car gần nhất 0,412 (trung vị 5 lô 0,20); Cyclist ngược xe ego 0,294 (trung vị 0,706); cờ L-YAW","0,176; 0,706; cờ L-NONE","chờ vòng 3 (P4): 2 Cyclist khác 787/277"

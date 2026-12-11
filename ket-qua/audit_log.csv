@@ -5,3 +5,6 @@ lo4,s03f52,p32,Cyclist,2,P3,Y,E6,chinh,box,N,"pp_id 863, 17 m (box ngẫu nhiên
 lo3,s01f33,p23,Cyclist,2,P3,Y,E4,chinh,box,N,"pp_id 802, 19 m: xe đạp không có người bị gán Cyclist; không xác định được L-YAW (lệch 154° so với Car pp_id 4)"
 lo3,s03f14,p25,Cyclist,2,P3,Y,E1,nang,box,N,"pp_id 787, 27 m: camera cho thấy box quay ngược so với người đạp xe (A); 1/2 Cyclist xác nhận L-YAW, chưa đủ 2/3"
 lo3,s04f59,p3,Car,2,P3,Y,E6,chinh,box,N,"pp_id 552, 11 m (box ngẫu nhiên): box không có vật (box ma); đỉnh đám điểm -0,76 m thấp hơn đỉnh box -0,09 m"
+lo3,s01f33,p3,Cyclist,2,P3,Y,E4,chinh,box,N,"pp_id 439, 8,6 m (mở thêm xác nhận L-YAW): camera cho thấy không phải Cyclist; không xét được hướng"
+lo3,s03f45,p2,Cyclist,2,P3,Y,E1,nang,lô,N,"pp_id 277, 8,3 m (mở thêm xác nhận L-YAW): box chỉ sang phải, người đạp xe đi ngược lại (A); Cyclist thật thứ 2/2 bị quay ngược"
+lo3,s03f45,p3,Cyclist,2,P3,Y,E4,chinh,box,N,"pp_id 957, 22,7 m (mở thêm xác nhận L-YAW): camera cho thấy không phải Cyclist; không xét được hướng"

@@ -67,4 +67,4 @@ Cách rút box:
 
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
--
+- thay đổi 14:23: lo3 tính tỉ lệ xác nhận L-YAW trên các box là Cyclist thật (2/2: pp_id 787, 277), bỏ 3 box mở ra không phải Cyclist (pp_id 802, 439, 957) vì không xét được hướng, thay cho "≥ 2/3 box mở ra" ở mục 4; vì bằng chứng số thêm: lật thử 180° toàn bộ Cyclist lo3 đưa tỉ lệ ngược xe ego từ 0,294 về 0,706 (= trung vị 5 lô kia) và tỉ lệ ngược Car gần nhất từ 0,412 về 0,176 (trung vị 0,20). lo3 dùng 6 lượt ở vòng 2 (kế hoạch 3), 3 lượt thêm lấy từ dự phòng chung.
