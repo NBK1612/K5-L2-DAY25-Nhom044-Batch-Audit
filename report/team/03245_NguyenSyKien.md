@@ -35,10 +35,10 @@ Tổng 15 box (lo5 4, lo6 11): E6 9, OK 4, E8 1, E3 1.
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
 | --- | --- | --- | --- |
 | T1 · Frame đo mốc đối chiếu | Pre-label tiết kiệm công, nhưng box ma là phần tốn công nhất | `s05f12`: tiết kiệm 60% so với vẽ mới; vẫn còn 12 box ma phải xóa và 7 vật bị bỏ sót phải thêm (`prelabel_report.md`) | Khi chấm QC, để ý box ma (E6) và box trùng |
-| Lô của tôi ở vòng 1 (lo6 · đọc báo cáo script) | L-Z: cả lô lơ lửng | Đáy − mặt đất Car +0,518 m, Cyclist +0,555 m (5 lô kia +0,079 / +0,116); 71% Car có cờ E2; script gợi ý `--dz` ≈ −0,44 | Mở 2 Car rõ để xem đáy box so với mặt đường |
+| Lô của tôi ở vòng 1 (lo6 · đọc báo cáo script) | L-Z: cả lô lơ lửng | Đáy − mặt đất Car +0,518 m, Cyclist +0,555 m (5 lô kia +0,079 / +0,116); 71% Car có cờ E2; script gợi ý `--dz` ≈ −0,44 | Chuyển cho P1 (vòng 2 lo6): mở 2 Car rõ để xem đáy box so với mặt đường |
 | Lô của tôi ở vòng 2 (lo5) | Không có lỗi cả lô | Cờ L-Z, L-SIZE chỉ ở Pedestrian (n = 10). Tôi mở (`audit_log.csv` dòng 20–22): 634, 487 (2 Pedestrian lệch nhất) không phải người; box ngẫu nhiên 872 OK; Car và Cyclist không cờ | Không sửa lo5 |
 | Lô của tôi ở vòng 3 (lo3, lo4) | Hai phép sửa đúng | Tôi mở trên tệp đã sửa (`audit_log.csv` dòng 29–32). lo3_fixed: Cyclist 861 đúng hướng; 459 không phải Cyclist. lo4_fixed: Car 626 và 447 ôm vừa xe sau ×1,17 | Rút mẫu QC trên tệp cuối |
-| Một cảnh báo của script mà tôi cho là nhầm | `qc_sample.py summary` gợi ý Rework cho lo1, lo2, lo4, lo6 | Gợi ý dựa trên E6 chiếm hơn 30% mẫu của lô (lo6 7/11). Nhưng E6 có ở cả 6 lô (25/60), kể cả lo2, lo5 không sửa gì, và phép sửa không thêm box nào | Release, ghi box ma vào TK-1 làm lỗi của model |
+| Một cảnh báo của script mà tôi cho là nhầm | `qc_sample.py summary` gợi ý Rework cho lo1, lo2, lo4, lo6 | Gợi ý dựa trên E6 chiếm hơn 30% mẫu của lô (lo6 7/11). Nhưng E6 có ở cả 6 lô (25/60), kể cả lo2, lo5 không sửa gì, và phép sửa không thêm box nào | Release; box ma là lỗi của model, P3 đưa vào TK-1 |
 | Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | lo6 `s01f43` p34, Car (QC số 53) | Sau dz −0,48, đáy box chạm mặt đường nên tôi định cho OK. Xem kỹ thì box chỉ dài 3,4 m, trong khi xe sedan dài ≈ 4,5 m (E3) | Lỗi lẻ: Car lo6 không có cờ L-SIZE |
 
 Một điều tôi vẫn còn phân vân sau khi tự đối chiếu:

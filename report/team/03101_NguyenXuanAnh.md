@@ -38,14 +38,14 @@ Tổng 15 box (lo2 4, lo3 10, lo4 1): OK 7, E6 4, E3 1, E7 1, E1 1, E4 1.
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
 | --- | --- | --- | --- |
 | T1 · Frame đo mốc đối chiếu | Dùng pre-label rồi sửa thì rẻ hơn vẽ mới | `s05f12`: công sửa 11,6 so với 29 công vẽ mới (tiết kiệm 60%). 10 box đầu chỉ cần sửa 1 box (hạ đáy `p10` từ −1,36 xuống −1,70 m). Phần đắt nhất là 12 box ma và 7 vật bị bỏ sót | Đưa box ma và vật bị bỏ sót vào kế hoạch soát lô (`audit_plan.md`) |
-| Lô của tôi ở vòng 1 (lo3, lo4 · đọc báo cáo script) | lo4: L-SIZE Car chắc chắn. lo3: L-YAW mới là dấu hiệu, chưa phải bằng chứng | lo4: Car co cả 3 chiều (0,877 / 0,855 / 0,852), 0% Car nằm trong Bảng 4.3. lo3: tỉ lệ Cyclist ngược xe ego 0,29 so với 0,71 ở 5 lô kia, vượt ngưỡng sát nút (lệch 0,41, ngưỡng 0,40, n = 17) | Mở ít nhất 2 Cyclist thật của lo3 trên camera |
+| Lô của tôi ở vòng 1 (lo3, lo4 · đọc báo cáo script) | lo4: L-SIZE Car chắc chắn. lo3: L-YAW mới là dấu hiệu, chưa phải bằng chứng | lo4: Car co cả 3 chiều (0,877 / 0,855 / 0,852), 0% Car nằm trong Bảng 4.3. lo3: tỉ lệ Cyclist ngược xe ego 0,29 so với 0,71 ở 5 lô kia, vượt ngưỡng sát nút (lệch 0,41, ngưỡng 0,40, n = 17) | Chuyển cho P3 (vòng 2 lo3): mở ít nhất 2 Cyclist thật của lo3 trên camera |
 | Lô của tôi ở vòng 2 (lo1, lo2) | lo1: L-XY, dịch (−0,35; +0,35). lo2: không có lỗi cả lô | Tôi mở (`audit_log.csv` dòng 11–13, 17–19). lo1: Car 650 lệch khỏi xe (A); 293 tôi thấy như lệch hướng khác (B) vì xe quay ngược chiều, nhưng tính trên trục bản đồ thì lệch cùng vector với lô; 699 không phải Cyclist. lo2: 3/3 Cyclist box ôm vừa | Sửa lo1 bằng dịch dx −0,35, dy +0,35 cho cả 220 box. Ghi thay đổi vào `audit_plan.md` lúc 15:03: đếm 293 là box xác nhận theo trục bản đồ, chọn box ≥ 100 điểm, < 25 m |
 | Lô của tôi ở vòng 3 (lo6) | Phép hạ dz −0,48 đúng | Tôi mở trên lo6_fixed (`audit_log.csv` dòng 33–34): Car 405 có đáy chạm mặt đường; Cyclist 62 không phải Cyclist nên không xét được độ cao | — |
-| Một cảnh báo của script mà tôi cho là nhầm | lo2 · L-SIZE Cyclist, Pedestrian | Hệ số không đều (Cyclist rộng ×1,13 nhưng cao ×0,84; Pedestrian dài ×0,82), không giống một phép nhân đồng loạt. Mở 3/3 Cyclist box ôm vừa | Giữ nguyên lo2, Release |
+| Một cảnh báo của script mà tôi cho là nhầm | lo2 · L-SIZE Cyclist, Pedestrian | Hệ số không đều (Cyclist rộng ×1,13 nhưng cao ×0,84; Pedestrian dài ×0,82), không giống một phép nhân đồng loạt. Mở 3/3 Cyclist box ôm vừa | Không sửa lo2; đề xuất Release (P4 quyết) |
 | Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | lo3 `s03f45` p33, Car (QC số 25) | Lỗi cả lô của lo3 chỉ ở Cyclist, nên Car tôi định cho qua. Xem kỹ thì đầu xe nhô ra khỏi box ≈ 0,6 m (E7) | Lỗi lẻ, ghi QC |
 
 Một điều tôi vẫn còn phân vân sau khi tự đối chiếu:
-- **QC số 28 (lo3 `s05f24` p29, pp_id 715, 46 m).** Box này là một Cyclist thật, nhưng vẫn ngược hướng sau khi P3 lật cả 38 Cyclist của lo3: xe máy chạy sang trái mà box quay sang phải. Tính cả box này thì 3/4 Cyclist thật đã xem khớp với phép lật. Vẫn đủ để giữ phép sửa, nhưng có thể không phải mọi Cyclist của lo3 đều bị lật lúc đầu. Tôi muốn mở thêm vài Cyclist rõ trên lo3_fixed trước khi khẳng định.
+- **QC số 28 (lo3 `s05f24` p29, pp_id 715, 46 m).** Box này là một Cyclist thật, nhưng vẫn ngược hướng sau khi P3 lật cả 38 Cyclist của lo3: xe máy chạy sang trái mà box quay sang phải. Tính cả box này thì 3/4 Cyclist thật đã xem khớp với phép lật. Vẫn đủ để giữ phép sửa, nhưng có thể không phải mọi Cyclist của lo3 đều bị lật lúc đầu. Nên mở thêm vài Cyclist rõ trên lo3_fixed (phần xác minh lo3 của P4) trước khi khẳng định.
 
 ## Exit ticket
 
@@ -60,7 +60,7 @@ Một điều tôi vẫn còn phân vân sau khi tự đối chiếu:
 
    Người khác kiểm lại được bằng `evidence` của `batch_rule_yaw` trong `batch_report.json`.
 
-   Ngược lại, QC số 25 (lo3, Car đầu xe nhô khỏi box 0,6 m, E7) là lỗi một box: Car lo3 không có cờ nào, và các Car khác của lo3 trong QC đều OK.
+   Ngược lại, QC số 25 (lo3, Car đầu xe nhô khỏi box 0,6 m, E7) là lỗi một box: Car lo3 không bị cờ lỗi cả lô, và trong 7 Car lo3 của QC không box nào khác lệch tâm.
 
 2. **Sau một phép sửa, bằng chứng nào cho tôi giữ hay hoàn tác?**
 
@@ -70,7 +70,7 @@ Một điều tôi vẫn còn phân vân sau khi tự đối chiếu:
    - box mở trên tệp đã sửa (do người xác minh ở vòng 3 mở) thì đúng.
 
    Ví dụ **lo1, phép dịch (−0,35; +0,35) tôi áp cho cả 220 box ở vòng 2**:
-   - tỉ lệ điểm lọt box Car đổi từ 0,73 thành 1,00, Cyclist từ 0,58 thành 1,00 (các lô khác 0,99–1,00);
+   - tỉ lệ điểm lọt box Car đổi từ 0,73 thành 1,00, Cyclist từ 0,58 thành 1,00 (lo2, lo3, lo5, lo6: 0,99–1,00);
    - phép dịch tốt nhất còn lại (−0,03; −0,03), gần 0;
    - tỉ lệ box ma theo script ở Car giảm từ 8,5% xuống 3,5%.
 
