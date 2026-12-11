@@ -8,3 +8,6 @@ lo3,s04f59,p3,Car,2,P3,Y,E6,chinh,box,N,"pp_id 552, 11 m (box ngẫu nhiên): bo
 lo3,s01f33,p3,Cyclist,2,P3,Y,E4,chinh,box,N,"pp_id 439, 8,6 m (mở thêm xác nhận L-YAW): camera cho thấy không phải Cyclist; không xét được hướng"
 lo3,s03f45,p2,Cyclist,2,P3,Y,E1,nang,lô,N,"pp_id 277, 8,3 m (mở thêm xác nhận L-YAW): box chỉ sang phải, người đạp xe đi ngược lại (A); Cyclist thật thứ 2/2 bị quay ngược"
 lo3,s03f45,p3,Cyclist,2,P3,Y,E4,chinh,box,N,"pp_id 957, 22,7 m (mở thêm xác nhận L-YAW): camera cho thấy không phải Cyclist; không xét được hướng"
+lo1,s05f39,p29,Car,2,P3,Y,E7,chinh,lô,N,"pp_id 650, 14,4 m: đám điểm lệch ra một phía khỏi box, box ôm hụt (A); chọn trong box ≥ 100 điểm, < 25 m vì 2 box lệch nhất (pp_id 931, 945) chỉ 45 điểm"
+lo1,s01f59,p33,Cyclist,2,P3,Y,E4,chinh,box,N,"pp_id 699, 15,6 m: không phải Cyclist; không xét được lệch vị trí"
+lo1,s03f21,p4,Car,2,P3,Y,E7,chinh,lô,N,"pp_id 293, 21,1 m (box ngẫu nhiên, seed Nhom044-lo1): box lệch khỏi vật (B: người xem thấy khác hướng vì nhìn theo thân xe); theo trục bản đồ cần dịch (-0,77; +0,39), cùng chiều với cả lô; dịch (-0,35; +0,35) đưa điểm lọt box 0,33 -> 0,97: tính là xác nhận L-XY"
