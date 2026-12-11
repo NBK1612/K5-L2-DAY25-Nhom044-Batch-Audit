@@ -1,17 +1,18 @@
 {
-  "group": "N03",
+  "group": "Nhom044",
   "lots": {
     "lo1": {
       "flag": true,
-      "type": "L-Z",
-      "scope": "Car",
+      "type": "L-XY",
+      "scope": "tất cả",
       "fix": {
-        "dz": -0.2
+        "dx": -0.35,
+        "dy": 0.35
       },
-      "evidence": "median_base_car -1.52 so với -1.74 (n=31); soi 3 box: cả 3 lơ lửng",
+      "evidence": "Car, Cyclist, Pedestrian cùng lệch một vector: dịch tốt nhất Car (-0,35; +0,35), Cyclist (-0,38; +0,36) m; điểm lọt box gốc Car 0,73, Cyclist 0,58. Mở box: pp_id 650 và 293 xác nhận, sau sửa pp_id 632 lọt box 0,70 -> 1,00. Sau sửa: lọt box 1,00/1,00, dịch tốt nhất ~0, không cờ L-XY. Cờ L-Z Cyclist còn lại do box nhầm class (2/2 Cyclist mở ra không phải Cyclist).",
       "verdict": "Release",
-      "root_cause": "model",
-      "opened": 7,
+      "root_cause": "cảm biến",
+      "opened": 9,
       "final_file": "lo1_fixed.json"
     },
     "lo2": {
@@ -19,11 +20,64 @@
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "không chỉ số nào vượt ngưỡng; soi 5 box ngẫu nhiên: 0 lỗi chính",
-      "verdict": "Hold",
+      "evidence": "Cờ L-SIZE Cyclist yếu (trong Bảng 4.3 0,53 so với 5 lô 0,97; cao 0,84 lần) nhưng 3/3 Cyclist mở ra box ôm vừa, nên là báo nhầm. Không chỉ số nào khác vượt ngưỡng. QC 10 box: 5 OK, 4 E6 (box ma, gặp ở cả 6 lô), 1 E3.",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 3,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dyaw": 3.1416
+      },
+      "evidence": "Cyclist ngược Car gần nhất 0,41 (trung vị 5 lô 0,20); Cyclist ngược xe ego 0,29 (5 lô 0,71). Mở box: 2/2 Cyclist thật quay ngược (pp_id 787, 277), 3 box khác không phải Cyclist. Sau lật 180°: 0,18 và 0,71, không cờ; pp_id 861 đúng hướng trên camera.",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 8,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.17,
+        "scale_w": 1.17,
+        "scale_h": 1.17,
+        "keep_base": true
+      },
+      "evidence": "Car co ≈ 0,86 cả 3 chiều (l/w/h 3,54/1,49/1,27 m; tỉ số 0,877/0,855/0,852 so với 5 lô); 0% Car trong Bảng 4.3; 2/2 Car mở ra xác nhận (pp_id 949, 823). Sau ×1,17 giữ đáy: 4,14/1,74/1,49 m, trong Bảng 4.3 0,61 (5 lô 0,57), E3 Car 48 -> 1, không cờ; pp_id 626 và 447 OK.",
+      "verdict": "Release",
       "root_cause": "quy trình",
       "opened": 5,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Cờ L-Z và L-SIZE chỉ ở Pedestrian (n=10; đáy-đất +0,49 so với 5 lô +0,14). 2/2 Pedestrian lệch nhất mở ra không phải người (pp_id 634, 487), box ngẫu nhiên pp_id 872 OK: cờ do box nhầm class, không phải lỗi cả lô. Car, Cyclist không cờ.",
+      "verdict": "Release",
+      "root_cause": "",
+      "opened": 3,
       "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "tất cả",
+      "fix": {
+        "dz": -0.48
+      },
+      "evidence": "Mọi class cao hơn mặt đất ≈ 0,5 m (Car +0,518, Cyclist +0,555; 5 lô +0,084/+0,116); Car E2 71%. Mở box: 2/2 Car thật lơ lửng (pp_id 527, 185). Sau dz -0,48: Car +0,038, đáy -1,71 m, E2 30%, không cờ; pp_id 405 đáy chạm đường.",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 7,
+      "final_file": "lo6_fixed.json"
     }
   }
 }
