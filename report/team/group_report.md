@@ -7,7 +7,7 @@
   - Vòng 2 mở box và sửa: P1 lo6 (sửa dz); P2 lo1, lo2 (sửa lo1); P3 lo3, lo4 (sửa cả hai); P4 lo5.
   - Vòng 3 xác minh sau sửa: P1 lo5; P2 lo6; P3 lo1, lo2; P4 lo3, lo4.
 - **Mốc:** `audit_plan.md` push lúc 12:02. Bài khóa với tag `lock-d25` lúc 16:49.
-- **Công cụ AI:** Claude Code trên máy chung hỗ trợ viết script và soạn tài liệu, chỉ dùng số liệu nhãn và văn bản, không đưa ảnh hay dữ liệu VF. Mọi kết luận khi mở box và QC đều do thành viên xem trực tiếp trên CVAT. Box mở ở T4 do người phụ trách lô theo bảng xoay vòng trong `TEAM.md` xem; `audit_log.csv` ghi reviewer P3 cho mọi dòng, và cột `rechecked` của `fix_log.csv` ghi "vòng 3 (P3, …)", vì P3 giữ nhật ký. QC ghi đúng người chấm ở cột `reviewer` của `qc.csv`.
+- **Công cụ AI:** Claude Code trên máy chung hỗ trợ viết script và soạn tài liệu, chỉ dùng số liệu nhãn và văn bản, không đưa ảnh hay dữ liệu VF. Mọi kết luận khi mở box và QC đều do thành viên xem trực tiếp trên CVAT. Box mở ở T4 do người phụ trách lô theo bảng xoay vòng trong `TEAM.md` xem; Người xem đúng theo bảng xoay vòng: P1 dòng 14–16, 23–24; P2 dòng 11–13, 17–19, 33–34; P3 dòng 2–10, 25–28, 35–36; P4 dòng 20–22, 29–32 (xem mục "điều nhóm bỏ sót"). QC ghi đúng người chấm ở cột `reviewer` của `qc.csv`.
 
 ## Bảng 6 lô
 
@@ -43,6 +43,7 @@ Lý do đầy đủ ở [`decision.md`](../../ket-qua/decision.md).
 **Nhóm tự thấy trước khi Coach công bố đáp án:**
 - QC thấy 1 Cyclist ở lo3 ngược hướng sau khi lật (pp_id 715, 46 m). Tính cả box này, 3/4 Cyclist thật đã xem khớp với phép lật; nhóm chưa xem thêm.
 - Box ma (25/60) và box trên xe thu dữ liệu (31 box < 2 m) còn nguyên trong tệp cuối. Ngưỡng điểm 0,6 mới kiểm trên 24 box; 12/25 box ma không có điểm.
+- **Lỗi ghi nhật ký:** cột reviewer trong `audit_log.csv` và cột `rechecked` trong `fix_log.csv` ghi P3 cho mọi dòng, vì đã ghi mã người nhập kết quả thay vì người xem, trái với `TEAM.md` ("dùng đúng mã này trong mọi nhật ký"). Hai tệp đã khóa ở `lock-d25` nên nhóm không sửa. Người xem đúng: P1 dòng 14–16, 23–24; P2 dòng 11–13, 17–19, 33–34; P3 dòng 2–10, 25–28, 35–36; P4 dòng 20–22, 29–32.
 - Chưa kiểm lỗi thiếu box (E5), box ngoài 50 m, các class Pedestrian, Truck, Bus và tỉ lệ E1 của Car gần xe.
 
 **So với đáp án của Coach (T7):** <P5 điền: lô nào đúng hoặc sai, sai chỗ nào>

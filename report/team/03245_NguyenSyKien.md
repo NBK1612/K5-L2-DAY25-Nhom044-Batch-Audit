@@ -5,7 +5,7 @@ Nhóm Nhom044 · Day 25 · vai trò trong [TEAM.md](../../TEAM.md)
 ## Phần việc
 
 - **QC:** rút mẫu 60 box bằng `qc_sample.py draw` với seed `Nhom044` trên tệp cuối; chấm box số 46–60 (reviewer P4); tổng hợp bằng `qc_sample.py summary`.
-- **Phụ trách lô theo bảng xoay vòng:** vòng 1 lo6 (đọc báo cáo script); vòng 2 lo5; vòng 3 lo3, lo4. Tôi tự mở box lô của mình: vòng 2 lo5 (`audit_log.csv` dòng 20–22), vòng 3 lo3, lo4 trên tệp đã sửa (dòng 29–32). `audit_log.csv` ghi reviewer P3 cho mọi dòng, và cột `rechecked` của `fix_log.csv` ghi "vòng 3 (P3, …)", vì P3 giữ nhật ký; người mở box, sửa và xác minh thực tế là người phụ trách lô theo bảng xoay vòng.
+- **Phụ trách lô theo bảng xoay vòng:** vòng 1 lo6 (đọc báo cáo script); vòng 2 lo5; vòng 3 lo3, lo4. Tôi tự mở box lô của mình: vòng 2 lo5 (`audit_log.csv` dòng 20–22), vòng 3 lo3, lo4 trên tệp đã sửa (dòng 29–32). Cột reviewer trong `audit_log.csv` và cột `rechecked` trong `fix_log.csv` ghi P3 cho mọi dòng là **lỗi khi ghi nhật ký** (ghi mã người nhập kết quả thay vì người xem). Tệp đã khóa nên nhóm không sửa. Người xem đúng theo bảng xoay vòng: P1 dòng 14–16, 23–24; P2 dòng 11–13, 17–19, 33–34; P3 dòng 2–10, 25–28, 35–36; P4 dòng 20–22, 29–32.
 - **Quyết định 6 lô** trong `decision.md`: cả 6 lô Release, không làm theo gợi ý Rework của `qc_sample.py summary` vì box ma có ở cả 6 lô.
 
 ## Box tôi chấm trong QC (`qc.csv`, reviewer P4)

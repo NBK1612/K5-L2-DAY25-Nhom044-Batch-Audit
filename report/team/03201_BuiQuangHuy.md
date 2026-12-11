@@ -5,7 +5,7 @@ Nhóm Nhom044 · Day 25 · vai trò trong [TEAM.md](../../TEAM.md)
 ## Phần việc
 
 - **Mở box lô của tôi theo bảng xoay vòng:** vòng 2 lo3, lo4 trên task gốc (`audit_log.csv` dòng 2–10); vòng 3 lo1 (dòng 25–28, 35–36), trên task đã sửa 99 và task gốc 93. Với mỗi box tôi đối chiếu point cloud với ảnh camera, ghi kết luận A/B/C/D kèm ghi chú.
-- **Giữ nhật ký:** ghi cả 35/40 lượt mở box của nhóm vào `audit_log.csv`. Cột reviewer ghi P3 cho mọi dòng, và cột `rechecked` của `fix_log.csv` ghi "vòng 3 (P3, …)", vì tôi là người ghi; người xem thực tế là người phụ trách lô theo bảng xoay vòng.
+- **Giữ nhật ký:** ghi cả 35/40 lượt mở box của nhóm vào `audit_log.csv`. Cột reviewer trong `audit_log.csv` và cột `rechecked` trong `fix_log.csv` ghi P3 cho mọi dòng là **lỗi khi ghi nhật ký** (ghi mã người nhập kết quả thay vì người xem). Tệp này thuộc phần tôi phụ trách nhưng đã khóa nên không sửa được. Người xem đúng theo bảng xoay vòng: P1 dòng 14–16, 23–24; P2 dòng 11–13, 17–19, 33–34; P3 dòng 2–10, 25–28, 35–36; P4 dòng 20–22, 29–32.
 - **Từ nhật ký, tổng hợp kết quả mở box của cả nhóm để:**
   - xác nhận 4 lỗi cả lô: lo1 L-XY, lo3 L-YAW, lo4 L-SIZE, lo6 L-Z;
   - bác 3 cờ nhầm: lo2 L-SIZE, lo5 Pedestrian, và cờ L-Z Cyclist ở lo1 sau sửa;

@@ -7,7 +7,7 @@ Nhóm Nhom044 · Day 25 · vai trò trong [TEAM.md](../../TEAM.md)
 - **T1:** `prelabel_report.md`, đo trên frame `s05f12`. Sửa pre-label tiết kiệm 17,4/29 công (60%) so với vẽ mới.
 - **T2:** `audit_plan.md` push lúc 12:02 (trước hạn 15:00), đồng bộ ngưỡng với script lúc 12:08. Thêm các dòng "thay đổi" khi đổi cách chọn box lúc 14:23 (lo3), 15:03 (lo1) và 15:28 (lo6).
 - **Hướng dẫn:** mã lỗi, luật quyết định, nguyên nhân gốc trong `diagnosis.json`. Nhắc giờ, đổi vòng, theo dõi checkpoint đến `lock-d25`.
-- **Phụ trách lô theo bảng xoay vòng:** vòng 1 lo3, lo4 (đọc báo cáo script); vòng 2 lo1, lo2; vòng 3 lo6. Tôi tự mở box lô của mình: vòng 2 lo1, lo2 (`audit_log.csv` dòng 11–13, 17–19), vòng 3 lo6 (dòng 33–34). `audit_log.csv` ghi reviewer P3 cho mọi dòng, và cột `rechecked` của `fix_log.csv` ghi "vòng 3 (P3, …)", vì P3 giữ nhật ký; người mở box, sửa và xác minh thực tế là người phụ trách lô theo bảng xoay vòng.
+- **Phụ trách lô theo bảng xoay vòng:** vòng 1 lo3, lo4 (đọc báo cáo script); vòng 2 lo1, lo2; vòng 3 lo6. Tôi tự mở box lô của mình: vòng 2 lo1, lo2 (`audit_log.csv` dòng 11–13, 17–19), vòng 3 lo6 (dòng 33–34). Cột reviewer trong `audit_log.csv` và cột `rechecked` trong `fix_log.csv` ghi P3 cho mọi dòng là **lỗi khi ghi nhật ký** (ghi mã người nhập kết quả thay vì người xem). Tệp đã khóa nên nhóm không sửa. Người xem đúng theo bảng xoay vòng: P1 dòng 14–16, 23–24; P2 dòng 11–13, 17–19, 33–34; P3 dòng 2–10, 25–28, 35–36; P4 dòng 20–22, 29–32.
 - **Sửa lô của tôi:** lo1, dịch dx −0,35, dy +0,35 cho cả 220 box (vòng 2).
 - **QC:** chấm box số 16–30 trong `qc.csv` (reviewer P2).
 
